@@ -38,7 +38,7 @@ Then merge C11, C12, C21, C22 to get the final matrix C.
 
 ## Program:
 ```
-Program to implement Reverse a String
+Program to multiply two matrices using Strassen's algorithm
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
