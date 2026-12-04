@@ -24,11 +24,11 @@ If the result is 0, then n is a power of two; otherwise, it is not.
   
 
 ## Program:
-/*
+```
 Program to implement Reverse a String
-Developed by: Rakshithaprakash kumar
-Register Number: 
-/*
+Developed by: Subbiah S
+Register Number: 212223220111
+```
 ```
 
 import java.util.Scanner;
