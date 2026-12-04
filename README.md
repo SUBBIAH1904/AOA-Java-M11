@@ -24,7 +24,7 @@ End loop and stop the program.
 
 ## Program:
 ```
-Program to implement Reverse a String
+Program to print numbers from 1 to N
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
@@ -56,7 +56,6 @@ public class demo
 
 ## Result:
 The program successfully print all the numbers from 1 to N. 
-
 # EX 1B Power of 2
 ## DATE: 07.10.2026
 ## AIM:
@@ -84,7 +83,7 @@ If the result is 0, then n is a power of two; otherwise, it is not.
 
 ## Program:
 ```
-Program to implement Reverse a String
+Program to check if an integer is a power of two
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
@@ -125,7 +124,6 @@ public class Solution {
 
 ## Result:
 The program successfully implemented and the expected output is verified. 
-
 # EX 1C Valid Pairs using Brute Force Approach
 ## DATE: 07.10.2026
 ## AIM:
@@ -157,7 +155,7 @@ If true, increment count by 1.
 
 ## Program:
 ```
-Program to implement Reverse a String
+Program to count valid pairs with absolute difference k using Brute Force
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
@@ -202,7 +200,6 @@ public class CountPairsWithDifference {
 
 ## Result:
 The program successfully implemented and the expected output is verified.
-
 # EX 1D Sorted Array using Divide and Conquer Approach.
 ## DATE: 07.10.2026
 ## AIM:
@@ -229,7 +226,7 @@ If (m + n) is odd, skip (m + n)/2 elements, then take the next smallest element 
 
 ## Program:
 ```
-Program to implement Reverse a String
+Program to find the median of two sorted arrays using Divide and Conquer
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
@@ -307,7 +304,6 @@ public class Solution {
 
 ## Result:
 The program successfully implemented and the expected output is verified.
-
 # EX 1E Integer Multiplication using Divide and Conquer Approach(Strassen’s algorithm).
 ## DATE: 07.10.2026
 ## AIM:
@@ -348,7 +344,7 @@ Then merge C11, C12, C21, C22 to get the final matrix C.
 
 ## Program:
 ```
-Program to implement Reverse a String
+Program to multiply two matrices using Strassen's algorithm
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
