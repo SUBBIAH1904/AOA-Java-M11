@@ -24,7 +24,7 @@ End loop and stop the program.
 
 ## Program:
 ```
-Program to implement Reverse a String
+Program to print numbers from 1 to N
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
