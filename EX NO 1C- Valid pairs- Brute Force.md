@@ -1,4 +1,3 @@
-
 # EX 1C Valid Pairs using Brute Force Approach
 ## DATE: 30.10.2026
 ## AIM:
@@ -29,11 +28,11 @@ If true, increment count by 1.
 5.Display the total count of such pairs and stop the program. 
 
 ## Program:
-/*
+```
 Program to implement Reverse a String
-Developed by: rakshithaprakash kumar
-Register Number:  
-*/
+Developed by: Subbiah S
+Register Number: 212223220111
+```
 
 ```
 
