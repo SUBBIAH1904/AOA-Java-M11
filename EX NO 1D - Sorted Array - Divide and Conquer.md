@@ -24,7 +24,7 @@ If (m + n) is odd, skip (m + n)/2 elements, then take the next smallest element 
 
 ## Program:
 ```
-Program to implement Reverse a String
+Program to find the median of two sorted arrays using Divide and Conquer
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
