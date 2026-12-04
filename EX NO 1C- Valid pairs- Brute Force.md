@@ -29,7 +29,7 @@ If true, increment count by 1.
 
 ## Program:
 ```
-Program to implement Reverse a String
+Program to count valid pairs with absolute difference k using Brute Force
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
