@@ -23,9 +23,11 @@ End loop and stop the program.
    
 
 ## Program:
+```
 Program to implement Reverse a String
-Developed by: rakshithaprakash kumar
-Register Number:
+Developed by: Subbiah S
+Register Number: 212223220111
+```
 ```
 import java.util.*; 
 public class demo   
