@@ -25,7 +25,7 @@ If the result is 0, then n is a power of two; otherwise, it is not.
 
 ## Program:
 ```
-Program to implement Reverse a String
+Program to check if an integer is a power of two
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
