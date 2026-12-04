@@ -1,5 +1,5 @@
 # EX 1B Power of 2
-## DATE: 30.10.2026
+## DATE: 07.10.2026
 ## AIM:
 To write a Java program to for given constraints.Given an integer n, return true if it is a power of two. Otherwise, return false.
 
